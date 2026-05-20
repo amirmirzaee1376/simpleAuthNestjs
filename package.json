@@ -1,0 +1,49 @@
+{
+  "name": "nestjs-auth-drizzle",
+  "version": "1.0.0",
+  "description": "A clean NestJS authentication API using PostgreSQL, Drizzle ORM, Joi, JWT, bcrypt, and Vitest.",
+  "private": true,
+  "scripts": {
+    "start:dev": "nest start --watch",
+    "dev": "nest start --watch",
+    "build": "nest build",
+    "start": "node dist/main.js",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "test": "vitest run --config vitest.config.mts",
+    "test:watch": "vitest --config vitest.config.mts",
+    "test:e2e": "vitest run src/tests/auth.e2e.test.ts --config vitest.config.mts",
+    "test:unit": "vitest run src/modules/**/*.test.ts --config vitest.config.mts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/jwt": "^11.0.0",
+    "@nestjs/platform-express": "^11.0.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.6.1",
+    "drizzle-orm": "^0.45.2",
+    "helmet": "^8.0.0",
+    "joi": "^18.0.0",
+    "pg": "^8.13.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.0",
+    "@nestjs/testing": "^11.0.0",
+    "@swc/core": "^1.15.33",
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.0",
+    "@types/supertest": "^6.0.0",
+    "drizzle-kit": "^0.31.10",
+    "supertest": "^7.1.0",
+    "typescript": "^5.8.0",
+    "unplugin-swc": "^1.5.9",
+    "vitest": "^3.2.0"
+  }
+}
